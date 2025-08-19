@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="login-box">
+      <div class="tab">
+        <button class="tab-btn active" onclick="showForm(event,'login')"><img src="images/ingresar.png">
+          Ingresar</button>
+        <button class="tab-btn" onclick="showForm(event,'register')"><img src="images/registro.png"> Registro</button>
+      </div>
+      <div class="form-content active">
+        <h2>Iniciar Sesión</h2>
+        <form id="loginForm" class="form">
+          <input type="email" placeholder="Correo electrónico" required>
+          <div class="password-container">
+            <input type="password" id="password3" placeholder="Contraseña" required>
+          </div>
+          <button type="submit" class="login-btn">Acceder</button>
+          <br><br>
+          <button type="button" id="googleLogin" class="login-btn1">Acceder con Google</button>
+          <br><br>
+          <button type="button" id="githubLogin" class="login-btn3">Acceder con GitHub</button>
+          <br><br>
+          <button type="button" id="facebookLogin" class="login-btn4">Acceder con Facebook</button>
+          <br><br>
+          <button type="button" id="logoutBtn" class="login-btn2">Cerrar Sesion</button>
+        </form>
+
+      </div>
+      <div id="register" class="form-content">
+        <h2>Registro</h2>
+        <form>
+          <input type="email" placeholder="Correo electrónico" required>
+          <div class="password-container">
+            <input type="password" id="password1" placeholder="Contraseña" required>
+          </div>
+          <div class="password-container">
+            <input type="password" id="password2" placeholder="Confirmar contraseña" required>
+          </div>
+          <button type="submit" class="login-btn">Crear cuenta</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+  <script src="js/auntentica.js" type="module"></script>
+</body>
+
+</html>
